@@ -36,4 +36,4 @@ export default function Login() {
       <Button title="Cadastrar" onPress={() => router.push("/register")} />
     </View>
   );
-}
+} 
